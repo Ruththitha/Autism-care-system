@@ -1,0 +1,17 @@
+com\autism\dto\PredictionResponse.class
+com\autism\repository\ScreeningResponseRepository.class
+com\autism\AutismCareApplication.class
+com\autism\controller\GamePerformanceController.class
+com\autism\model\ScreeningResponse.class
+com\autism\repository\UserRepository.class
+com\autism\repository\LearningActivityRepository.class
+com\autism\dto\ScreeningRequest.class
+com\autism\controller\ScreeningController.class
+com\autism\service\ScreeningService.class
+com\autism\service\LearningService.class
+com\autism\model\GamePerformance.class
+com\autism\controller\LearningController.class
+com\autism\model\LearningActivity.class
+com\autism\repository\GamePerformanceRepository.class
+com\autism\model\User.class
+com\autism\service\GamePerformanceService.class

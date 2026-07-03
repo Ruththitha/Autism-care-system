@@ -1,0 +1,6 @@
+USE autism_db;
+SET FOREIGN_KEY_CHECKS = 0;
+TRUNCATE TABLE game_performance;
+TRUNCATE TABLE screening_responses;
+TRUNCATE TABLE users;
+SET FOREIGN_KEY_CHECKS = 1;
